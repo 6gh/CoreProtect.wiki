@@ -36,14 +36,6 @@ Now change line 5 to contain version the latest version number (at the time of w
 
 ![image](https://github.com/user-attachments/assets/19133c4c-3d44-4e2b-a8ce-9172604034c1)
 
-Save the file, and now open the `build.gradle` file (also at the root of the directory)
-
-![image](https://github.com/user-attachments/assets/df9062a0-3f6a-4e76-880f-5815e4019983)
-
-Change line 10 to the latest version (again, 23.1 at the time of writing this), and add "development" in `projectBranch`
-
-![image](https://github.com/user-attachments/assets/9785b936-63d3-4323-b9cc-279c376df744)
-
 Save the file.
 
 ## Building the JAR
@@ -64,7 +56,7 @@ Now double click "compile" and wait until it says "BUILD SUCCESS" again.
 
 Finally, click "package" and wait again.
 
-After the build succeeds, open the `target` folder and there you will see `original-CoreProtect-XX.X.jar`
+After the build succeeds, open the `target` folder and there you will see `CoreProtect-XX.X.jar`
 
 ![image](https://github.com/user-attachments/assets/96059c0e-0456-461e-9c6f-2ab98ce284d4)
 
